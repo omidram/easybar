@@ -18,7 +18,7 @@ export function PublicFooter() {
           </div>
         </div>
         <div>
-          <h3 className="font-semibold">shidro</h3>
+          <h3 className="font-semibold">ایزی بار</h3>
           <div className="mt-3 grid gap-2 text-sm text-white/75">
             <Link href="/about">درباره ما</Link>
             <Link href="/how-it-works">روش کار</Link>

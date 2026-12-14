@@ -148,10 +148,10 @@ async function main() {
       id: "00000000-0000-0000-0000-000000000001",
       type: "PLATFORM",
       status: "APPROVED",
-      legalName: "shidro",
-      tradeName: "shidro",
+      legalName: "ایزی بار",
+      tradeName: "ایزی بار",
     },
-    update: { status: "APPROVED" },
+    update: { status: "APPROVED", legalName: "ایزی بار", tradeName: "ایزی بار" },
   });
 
   async function upsertUser(opts: {

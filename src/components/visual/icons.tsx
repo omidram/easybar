@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 
 export function BrandMark({ className }: { className?: string }) {
-  return <img src="/shidro-logo.png" alt="shidro" className={cn("h-12 w-auto object-contain", className)} />;
+  return <img src="/shidro-logo.png" alt="ایزی بار" className={cn("h-12 w-auto object-contain", className)} />;
 }
 
 export function TruckIcon({ className }: { className?: string }) {

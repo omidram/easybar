@@ -21,7 +21,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "shidro | تأمین و حمل سازمانی",
+  title: "ایزی بار | تأمین و حمل سازمانی",
   description: "سامانه تأمین عمده، تطبیق تأمین‌کننده و حمل بار برای فروشگاه‌های زنجیره‌ای",
   icons: { icon: "/shidro-logo.png", apple: "/shidro-logo.png" },
 };

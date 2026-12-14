@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/github/logo.png" width="96" height="96" alt="shidro logo"/>
+  <img src="docs/github/logo.png" width="96" height="96" alt="ایزی بار"/>
 </p>
 
-<h1 align="center">shidro</h1>
+<h1 align="center">ایزی بار</h1>
 
 <p align="center">
   <strong>Persian-first B2B cargo matching and logistics platform</strong><br/>
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/omidram/shidvar"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-omidram%2Fshidvar-181717?style=for-the-badge&logo=github"/></a>
+  <a href="https://github.com/omidram/easybar"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-omidram%2Feasybar-181717?style=for-the-badge&logo=github"/></a>
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
@@ -31,12 +31,12 @@
 ---
 
 <p align="center">
-  <img src="docs/github/hero.png" alt="shidro — night fleet, live matching, emerald tracking" width="100%"/>
+  <img src="docs/github/hero.png" alt="ایزی بار — night fleet, live matching, emerald tracking" width="100%"/>
 </p>
 
 ## What it is
 
-shidro is **not** a client-only mock. Persistence is PostgreSQL. Authorization is enforced on the server. Status changes go through state machines. Documents (KYC, invoices, proof of delivery) stay in private storage.
+ایزی بار is **not** a client-only mock. Persistence is PostgreSQL. Authorization is enforced on the server. Status changes go through state machines. Documents (KYC, invoices, proof of delivery) stay in private storage.
 
 | You get | How |
 | --- | --- |

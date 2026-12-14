@@ -144,7 +144,7 @@ export async function profitLossReport(
 
 export async function profitLossWorkbook(payload: ProfitLossPayload) {
   const workbook = new ExcelJS.Workbook();
-  workbook.creator = "shidro";
+  workbook.creator = "ایزی بار";
   const sheet = workbook.addWorksheet(payload.granularity === "daily" ? "سود و زیان روزانه" : "سود و زیان ماهانه", {
     views: [{ rightToLeft: true, state: "frozen", ySplit: 2 }],
   });
@@ -157,7 +157,7 @@ export async function profitLossWorkbook(payload: ProfitLossPayload) {
     { header: "سود / زیان (ریال)", key: "profit", width: 22 },
     { header: "تعداد بار تکمیل‌شده", key: "jobs", width: 20 },
   ];
-  sheet.spliceRows(1, 0, [payload.granularity === "daily" ? "گزارش سود و زیان روزانه شیدرو" : "گزارش سود و زیان ماهانه شیدرو"]);
+  sheet.spliceRows(1, 0, [payload.granularity === "daily" ? "گزارش سود و زیان روزانه ایزی بار" : "گزارش سود و زیان ماهانه ایزی بار"]);
   sheet.mergeCells(1, 1, 1, 7);
   sheet.getRow(1).font = { bold: true, size: 14 };
   sheet.getRow(1).alignment = { horizontal: "center" };

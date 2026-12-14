@@ -43,7 +43,7 @@ export function smsOtpBoundCode(code: string, host: string) {
 }
 
 export function loginOtpSmsText(code: string, host: string) {
-  return `کد ورود شیدرو: ${code}\n\n@${host} #${code}`;
+  return `کد ورود ایزی بار: ${code}\n\n@${host} #${code}`;
 }
 
 export function serviceSmsUrl(apiUrl: string) {

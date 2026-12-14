@@ -123,7 +123,7 @@ function RegisterForm() {
             بعد از ثبت‌نام، مدیریت اطلاعات و مدارک تکمیلی را از داخل پنل از شما می‌خواهد. هر حساب تازه ۱۰۰۰ اعتبار هدیه می‌گیرد.
           </p>
           <div className="rounded-2xl border border-border bg-card">
-            <div className="border-b border-border px-4 py-2 text-sm font-bold">قوانین و شرایط استفاده از شیدرو</div>
+            <div className="border-b border-border px-4 py-2 text-sm font-bold">قوانین و شرایط استفاده از ایزی بار</div>
             <div
               className="max-h-48 space-y-3 overflow-y-auto px-4 py-3 text-sm leading-7 text-muted"
               tabIndex={0}

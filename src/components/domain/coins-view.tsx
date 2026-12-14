@@ -74,7 +74,7 @@ export function CoinsView() {
   });
   return (
     <div className="grid gap-4">
-      <PageHeader title="اعتبارها" description="ارز داخلی shidro. هر حساب تازه ۱۰۰۰ اعتبار هدیه می‌گیرد." />
+      <PageHeader title="اعتبارها" description="ارز داخلی ایزی بار. هر حساب تازه ۱۰۰۰ اعتبار هدیه می‌گیرد." />
       {q.isLoading ? <p>در حال بارگذاری…</p> : null}
       {q.error ? <ErrorState message={formatApiError(q.error, "اعتبارها بارگذاری نشد")} /> : null}
       {q.data ? (

@@ -33,13 +33,13 @@ android {
         driver {
             dimension "role"
             applicationId "com.shidro.driver"
-            resValue "string", "app_name", "شیدرو راننده"
+            resValue "string", "app_name", "ایزی بار راننده"
             buildConfigField "String", "START_URL", "\"https://shidro.com/login?portal=DRIVER\""
         }
         owner {
             dimension "role"
             applicationId "com.shidro.owner"
-            resValue "string", "app_name", "شیدرو صاحب بار"
+            resValue "string", "app_name", "ایزی بار صاحب بار"
             buildConfigField "String", "START_URL", "\"https://shidro.com/login?portal=REQUESTER\""
         }
     }

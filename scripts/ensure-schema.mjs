@@ -39,11 +39,7 @@ for (const sql of enumValues) {
     console.warn("Enum update failed; prisma db push will try to add it.");
   }
 }
-let code = run(["db", "execute", "--file", sqlFile, "--schema", "prisma/schema.prisma"]);
-if (code !== 0) {
-  console.warn("SQL hotfix failed; falling back to prisma db push…");
-  code = run(["db", "push", "--skip-generate", "--accept-data-loss"]);
-}
+const code = run(["db", "execute", "--file", sqlFile, "--schema", "prisma/schema.prisma"]);
 if (code !== 0) {
   console.error("Schema sync failed. Login will break until columns exist.");
   process.exit(code);

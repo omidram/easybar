@@ -403,7 +403,7 @@ export function PortalShell({ portal, children }: { portal: keyof typeof NAV; ch
       <div className="min-w-0">
         <header className="sticky top-0 z-20 grid max-w-full gap-3 overflow-x-clip border-b border-border bg-card/80 px-3 py-3 backdrop-blur sm:px-4 md:px-8">
           {phoneShell ? (
-            <Link href={`/${portal}/dashboard`} className="mx-auto grid w-fit justify-items-center lg:hidden" aria-label="shidro">
+            <Link href={`/${portal}/dashboard`} className="mx-auto grid w-fit justify-items-center lg:hidden" aria-label="ایزی بار">
               <BrandMark className="h-16" />
             </Link>
           ) : null}
