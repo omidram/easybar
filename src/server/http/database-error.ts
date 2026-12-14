@@ -50,7 +50,7 @@ export function databaseUnavailableError(error: unknown): AppError {
   }
   return new AppError(
     "DATABASE_UNAVAILABLE",
-    "دیتابیس در دسترس نیست. اول npm run db:up، بعد npm run db:push و در صورت نیاز npm run db:seed را اجرا کنید.",
+    "دیتابیس در دسترس نیست. اول npm run db:up را اجرا کنید و بعد npm run db:ensure.",
     503,
   );
 }

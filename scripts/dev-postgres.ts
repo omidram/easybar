@@ -103,7 +103,7 @@ async function startEmbedded(parsed: ReturnType<typeof parseDatabaseUrl>) {
   }
 
   console.log(`PostgreSQL ready at postgresql://${parsed.user}@127.0.0.1:${parsed.port}/${parsed.database}`);
-  console.log("Leave this process running. In another terminal: npm run db:push && npm run db:seed");
+  console.log("Leave this process running. In another terminal: npm run db:ensure");
 
   const stop = async () => {
     await cluster.stop();
