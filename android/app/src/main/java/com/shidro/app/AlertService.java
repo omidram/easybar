@@ -150,8 +150,8 @@ public class AlertService extends Service {
     }
 
     private void show(JSONObject row) {
-        String title = row.optString("title", "اعلان شیدرو");
-        if (title.isEmpty()) title = "اعلان شیدرو";
+        String title = row.optString("title", "اعلان ایزی بار");
+        if (title.isEmpty()) title = "اعلان ایزی بار";
         String text = row.optString("body", "");
         String url = openUrl(row);
         Intent open = new Intent(this, MainActivity.class);
@@ -195,7 +195,7 @@ public class AlertService extends Service {
             : new Notification.Builder(this);
         return builder
             .setSmallIcon(android.R.drawable.stat_notify_chat)
-            .setContentTitle("شیدرو")
+            .setContentTitle("ایزی بار")
             .setContentText("اعلان‌ها روی گوشی هم می‌آید")
             .setOngoing(true)
             .build();
@@ -205,9 +205,9 @@ public class AlertService extends Service {
         if (Build.VERSION.SDK_INT < 26) return;
         NotificationManager manager = (NotificationManager) getSystemService(NOTIFICATION_SERVICE);
         if (manager == null) return;
-        NotificationChannel status = new NotificationChannel(STATUS_CHANNEL, "وضعیت شیدرو", NotificationManager.IMPORTANCE_MIN);
+        NotificationChannel status = new NotificationChannel(STATUS_CHANNEL, "وضعیت ایزی بار", NotificationManager.IMPORTANCE_MIN);
         status.setShowBadge(false);
-        NotificationChannel alerts = new NotificationChannel(ALERT_CHANNEL, "اعلان‌های شیدرو", NotificationManager.IMPORTANCE_HIGH);
+        NotificationChannel alerts = new NotificationChannel(ALERT_CHANNEL, "اعلان‌های ایزی بار", NotificationManager.IMPORTANCE_HIGH);
         manager.createNotificationChannel(status);
         manager.createNotificationChannel(alerts);
     }
